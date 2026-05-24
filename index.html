@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Abid Ali — Computer Vision Engineer</title>
+<title>Abid Ali — Applied ML Engineer and Computer Vision Researcher</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -158,7 +158,7 @@
 
   /* ── STATS ── */
   .stats-grid {
-    display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+    display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px;
     padding: 56px 0;
   }
   .stat-card {
@@ -413,9 +413,7 @@
       </div>
       <h1>Computer Vision Engineer<br><em>with a PhD in computer science & AI</em></h1>
       <p class="hero-sub">
-        I build and optimize deep learning systems for video understanding, multimodal AI, and real-world perception — deepfake detectors, spacecraft trackers, behavior analyzers.
-        <strong>PhD expertise in action & object detection, pose estimation, anomaly detection, and vision-language modeling.</strong>
-        Marie Curie Fellow · 6 years at INRIA and the University of Luxembourg. Now bringing research depth to industry.
+        I build and deploy computer vision and vision-language systems that work in production. My background spans six years of applied research at INRIA and the University of Luxembourg, covering video understanding, pose estimation, multimodal learning, and efficient model design with PEFT adapters. I recently shipped a full MLOps pipeline serving Qwen2-VL on serverless GPU infrastructure with automated CI/CD, experiment tracking, and a public demo. <strong>PhD expertise in action detection, pose estimation, anomaly detection, and vision-language modeling.</strong> Marie Curie Fellow. Now bringing research depth to production AI engineering.
       </p>
       <div class="hero-actions">
         <a href="#projects" class="btn-primary">View my work →</a>
@@ -491,6 +489,10 @@
       <div class="stat-num"><span class="stat-accent">EU</span></div>
       <div class="stat-label">Marie Curie Fellow<br>+ 2× hackathon winner</div>
     </div>
+    <div class="stat-card">
+      <div class="stat-num" style="font-size:22px;">Full Stack</div>
+      <div class="stat-label">MLOps pipeline: serving, CI/CD, monitoring, serverless GPU deployment</div>
+    </div>
   </div>
 </section>
 
@@ -547,6 +549,14 @@
           <span class="pill">AWS</span>
           <span class="pill">Multi-GPU (DDP)</span>
           <span class="pill">Docker</span>
+          <span class="pill">Modal</span>
+          <span class="pill">FastAPI</span>
+          <span class="pill">GitHub Actions</span>
+          <span class="pill">vLLM</span>
+          <span class="pill">Weights &amp; Biases</span>
+          <span class="pill">CI/CD pipelines</span>
+          <span class="pill">REST API design</span>
+          <span class="pill">Serverless GPU</span>
           <span class="pill">NumPy · Pandas</span>
           <span class="pill">Scikit-learn</span>
           <span class="pill">Dataset Curation</span>
@@ -587,6 +597,38 @@
         </div>
         <div class="project-footer">
           <span class="project-link project-link-muted">Preprint coming soon</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-header">
+          <div>
+            <div class="project-title">VLM Action Captioning Pipeline</div>
+            <div class="project-venue">
+              <span style="display:inline-flex;align-items:center;gap:5px;background:var(--green-bg);border:1px solid var(--green-mid);padding:2px 8px;border-radius:20px;font-size:11px;font-weight:500;color:var(--green);">
+                <span style="width:6px;height:6px;border-radius:50%;background:var(--green);display:inline-block;"></span>Live Demo
+              </span>
+            </div>
+          </div>
+          <div class="project-icon" style="background:#f0fdf4;">🎬</div>
+        </div>
+        <div class="project-body">
+          <p class="project-desc">End-to-end production MLOps pipeline deploying Qwen2-VL-2B-Instruct for video action understanding. Built the full stack from model serving to CI/CD automation: FastAPI inference server, Docker containerization, serverless GPU deployment on Modal, automated GitHub Actions pipeline, Weights and Biases experiment tracking, and public Gradio demo on Hugging Face Spaces.</p>
+          <div class="project-tags">
+            <span class="pill">PyTorch</span>
+            <span class="pill">FastAPI</span>
+            <span class="pill">Docker</span>
+            <span class="pill">Modal</span>
+            <span class="pill">GitHub Actions</span>
+            <span class="pill">Weights &amp; Biases</span>
+            <span class="pill">Gradio</span>
+            <span class="pill">vLLM</span>
+          </div>
+        </div>
+        <div class="project-footer">
+          <a href="https://huggingface.co/spaces/abidali1128/vlm-action-captioning" target="_blank" class="project-link">Live Demo</a>
+          <a href="https://abalikhan--vlm-action-captioning-api.modal.run/docs" target="_blank" class="project-link">API Docs</a>
+          <a href="https://github.com/abidali1128/vlm-action-captioning" target="_blank" class="project-link project-link-muted">GitHub</a>
         </div>
       </div>
 
@@ -687,6 +729,8 @@
             <li>Partnered with INRIA to integrate LLMs (Qwen, LLaVA-Next) for enhanced video analysis and contextual understanding in ASD research.</li>
             <li>Investigated multimodality foundation models for identity-based deepfake detection with POST Luxembourg.</li>
             <li>Designed multimodality models combining 3D CNN and Transformer networks across Skeleton, RGB, and text modalities.</li>
+            <li>Designed and deployed a serverless VLM inference pipeline serving Qwen2-VL-2B-Instruct on Modal GPU infrastructure with FastAPI, Docker, and automated CI/CD via GitHub Actions.</li>
+            <li>Built end-to-end MLOps pipeline covering model serving, containerization, experiment tracking with Weights and Biases, and continuous deployment to Hugging Face Spaces.</li>
           </ul>
         </div>
       </div>
@@ -891,7 +935,7 @@
     <div class="contact-box">
       <div>
         <h2>Let's build something together.</h2>
-        <p>I'm targeting senior applied AI and computer vision roles where I can help develop reliable, high-performance vision systems from research through deployment. Open to remote, hybrid, and relocation within France and Luxembourg.</p>
+        <p>I am targeting applied ML engineering and senior computer vision roles where I can develop reliable, high-performance vision systems from research through production deployment. Open to remote, hybrid, and relocation within France and Luxembourg.</p>
       </div>
       <div class="contact-links">
         <a href="mailto:aali.abidkhan@gmail.com" class="contact-link">
